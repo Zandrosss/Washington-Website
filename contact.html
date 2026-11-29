@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us - Washington State Guide</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <h1>Logo / Header</h1>
+            <h2>Inquiry Form</h2>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="olympia.html">Olympia</a>
+        <a href="bellevue.html">Bellevue</a>
+        <a href="leavenworth.html">Leavenworth</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- IMG_3818 Layout Structure -->
+    <div class="interior-container">
+        
+        <section class="main-section">
+            <h3>Department Inquiry</h3>
+            <img class="content-image" src="https://media.q4launch.website/uploads/sites/93/2020/05/Beautiful-Winter-Mountains-Snow-Forest-1024x683.jpg" alt="Scenic winter mountains and snow-covered forest">
+            <p class="image-credit">Image source: <a href="https://media.q4launch.website/uploads/sites/93/2020/05/Beautiful-Winter-Mountains-Snow-Forest-1024x683.jpg">Winter mountains image file</a>.</p>
+            <p>Please fill out the form below to submit a question to our department representatives.</p>
+
+            <form id="contactForm">
+                <div>
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div>
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="confirmEmail">Confirm Email Address:</label>
+                    <input type="email" id="confirmEmail" name="confirmEmail" required>
+                </div>
+                <div>
+                    <label for="question">Your Question:</label>
+                    <textarea id="question" name="question" rows="5" required></textarea>
+                </div>
+                <div>
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="side-aside">
+            <h3>Support Notes</h3>
+            <p>Make sure your email address matches in both designated fields before clicking submit, otherwise an alert confirmation error will trigger.</p>
+        </aside>
+
+    </div>
+
+    <!-- JavaScript Email Validation (Part E) -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            var email = document.getElementById("email").value;
+            var confirmEmail = document.getElementById("confirmEmail").value;
+
+            if (email !== confirmEmail) {
+                event.preventDefault(); 
+                alert("Email addresses do not match. Please verify your entries."); 
+            }
+        });
+    </script>
+
+    <section class="references" aria-labelledby="references-heading">
+        <h2 id="references-heading">References and Image Credit</h2>
+        <ol>
+            <li id="ref-1">Winter mountain image: <a href="https://media.q4launch.website/uploads/sites/93/2020/05/Beautiful-Winter-Mountains-Snow-Forest-1024x683.jpg">Q4 Launch image file</a>.</li>
+        </ol>
+    </section>
+
+    <footer id="main-footer">
+        <p>Footer - © 2026 Washington State Government Office</p>
+    </footer>
+</body>
+</html>

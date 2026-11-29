@@ -1,0 +1,273 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+body.city-page .city-content {
+    display: flow-root;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+ 
+body.olympia-page .city-content {
+    background-image: url("https://images.pexels.com/photos/37549409/pexels-photo-37549409.jpeg");
+}
+
+body.bellevue-page .city-content {
+    background-image: url("https://res.cloudinary.com/sv-bellevue/image/upload/v1738627985/cms_resources/clients/bellevue/DJI_20240812224636_0186_D_Enhanced_NR_8a7b9037-dbed-47bc-9962-153a27bd1c30.jpg");
+}
+
+body.leavenworth-page .city-content {
+    background-image: url("https://images.pexels.com/photos/5999119/pexels-photo-5999119.jpeg");
+}
+
+body.city-page .city-content nav {
+    background-color: #00796b;
+}
+
+body.city-page .main-section,
+body.city-page .side-aside {
+    background-color: white;
+}
+
+body.city-page #main-footer {
+    margin-top: 0;
+}
+
+header {
+    background-color: #004d40;
+    color: white;
+    padding: 1rem 2rem;
+    position: relative;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #00796b;
+    overflow: hidden;
+}
+
+nav a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 12px 18px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #004d40;
+    color: #e0f2f1;
+}
+
+/* LAYOUT 1: Home Page Wireframe (IMG_3817) */
+.home-container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.banner-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.banner-img-box {
+    flex: 2;
+    background-image: url("https://cdn.britannica.com/22/94422-050-29AC90D6/Seattle-Space-Needle.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    min-height: 260px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    text-shadow: 0 1px 3px #000;
+}
+
+.home-aside {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.home-section {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.content-image {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    margin: 0 0 16px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.highlight {
+    font-weight: bold;
+    color: #004d40;
+}
+
+.image-credit {
+    font-size: 0.85rem;
+}
+
+.city-content > .image-credit {
+    margin: 10px 20px;
+    color: white;
+    text-align: right;
+    text-shadow: 0 1px 3px #000;
+}
+
+.image-credit a {
+    color: inherit;
+}
+
+.references {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 18px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.references li {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+
+/* LAYOUT 2: Interior City Pages Wireframe (IMG_3818) */
+.interior-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 15px;
+}
+
+.main-section {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.side-aside {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+
+/* CSS Requirements */
+.float-img {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    max-width: 220px;
+}
+
+.badge-absolute {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #ff6f00;
+    color: white;
+    padding: 4px 8px;
+    font-size: 0.85rem;
+    border-radius: 3px;
+}
+
+.callout-relative {
+    position: relative;
+    top: -5px;
+    left: 5px;
+    background-color: #e0f2f1;
+    padding: 8px;
+    border-left: 3px solid #00796b;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.info-box {
+    margin-bottom: 15px;
+}
+
+#main-footer {
+    background-color: #004d40;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    clear: both;
+}
+
+/* Tables & Forms */
+table, th, td {
+    border: 1px solid #333;
+    border-collapse: collapse;
+    padding: 8px;
+}
+table {
+    width: 100%;
+    margin-top: 10px;
+}
+th {
+    background-color: #00796b;
+    color: white;
+}
+
+form div {
+    margin-bottom: 12px;
+}
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 7px;
+    box-sizing: border-box;
+}
+button {
+    background-color: #00796b;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #004d40;
+}
